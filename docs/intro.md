@@ -39,4 +39,4 @@ Admonitions like this render nicely.
 :::
 ```
 
-4. Run `npm run start` and check it locally.
+4. Run `pnpm start` and check it locally.

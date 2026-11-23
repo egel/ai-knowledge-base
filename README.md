@@ -7,15 +7,15 @@ Built with [Docusaurus](https://docusaurus.io).
 ## Quick start
 
 ```bash
-npm install
-npm run start        # dev server at http://localhost:3000
+pnpm install
+pnpm start        # dev server at http://localhost:3000
 ```
 
 ## Build & deploy
 
 ```bash
-npm run build        # static site in ./build
-npm run serve        # preview the production build locally
+pnpm build        # static site in ./build
+pnpm serve        # preview the production build locally
 ```
 
 Content is plain Markdown in `docs/` (and `blog/` for longer posts), so it can be deployed anywhere — GitHub Pages, Vercel, Netlify, Cloudflare Pages.
