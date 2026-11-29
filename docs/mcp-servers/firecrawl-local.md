@@ -101,13 +101,14 @@ pipeline (API → scraping engine → outbound network) works end to end.
 ### 5. Stop / restart
 
 :::warning
-I had problem with default code start of the project with `docker compose up -d` and had to remove
+I had problem with default code start of the project with `docker compose up -d` and had to remove following lines and after works correctly.
 
-```Dockerfile
-RUN --mount=type=cache,id=pnpm,target=/pnpm/store \                                                               │
-    --mount=type=cache,target=/usr/local/cargo/registry \                                                         │
-    --mount=type=cache,target=/app/native/target \                                                                │
-    pnpm install --frozen-lockfile
+```diff-dockerfile
+- RUN --mount=type=cache,id=pnpm,target=/pnpm/store \
+-     --mount=type=cache,target=/usr/local/cargo/registry \
+-     --mount=type=cache,target=/app/native/target \
+-     pnpm install --frozen-lockfile
++ RUN pnpm install --frozen-lockfile
 ```
 
 :::

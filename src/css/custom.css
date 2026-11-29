@@ -9,3 +9,35 @@
   --ifm-color-primary-lighter: #8579ed;
   --ifm-color-primary-lightest: #a29af2;
 }
+
+/* Diff highlighting (Prism diff / diff-highlight plugin) */
+.token.deleted {
+  background-color: rgba(255, 0, 0, 0.12);
+  color: #c0392b;
+}
+
+.token.inserted {
+  background-color: rgba(0, 255, 0, 0.12);
+  color: #22863a;
+}
+
+/* +/- prefix characters in diff-diff-highlight output */
+.token.prefix {
+  user-select: none;
+  opacity: 0.7;
+}
+
+/* unchanged context lines in diff-<lang> blocks */
+.token.unchanged {
+  opacity: 0.75;
+}
+
+html[data-theme='dark'] .token.deleted {
+  background-color: rgba(255, 85, 85, 0.15);
+  color: #ff7b72;
+}
+
+html[data-theme='dark'] .token.inserted {
+  background-color: rgba(46, 160, 67, 0.18);
+  color: #7ee787;
+}

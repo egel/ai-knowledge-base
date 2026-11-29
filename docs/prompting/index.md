@@ -13,7 +13,7 @@ Add a new note per technique — e.g. `docs/prompting/few-shot.md`, `chain-of-th
 
 ## Notes
 
-- [Writing a great AGENTS.md](/prompting/writing-agents-file) — a ready-to-use prompt for generating AGENTS.md files
+- [Writing a great AGENTS.md](./writing-agents-file) — a ready-to-use prompt for generating AGENTS.md files
 
 ## Useful starting points
 

@@ -8,7 +8,6 @@ const config = {
   title: 'AI Knowledge Base',
   tagline: 'Everything I learn about creating stuff with AI',
   favicon: 'img/favicon.ico',
-
   url: 'https://your-github-username.github.io',
   baseUrl: '/ai-knowledge-base/',
 
@@ -17,6 +16,8 @@ const config = {
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
+
+  clientModules: ['./src/clientModules/prism-diff-highlight.js'],
 
   i18n: {
     defaultLocale: 'en',
@@ -83,6 +84,7 @@ const config = {
       prism: {
         theme: prismThemes.github,
         darkTheme: prismThemes.dracula,
+        additionalLanguages: ['docker'],
       },
     }),
 };
