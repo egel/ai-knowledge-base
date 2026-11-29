@@ -17,6 +17,7 @@ prompts, tools, workflows, code snippets and lessons learned.
 | **Tools**     | Notes on AI tools, models and services                                |
 | **Workflows** | End-to-end recipes: how to build X with AI step by step               |
 | **Gotchas**   | Pitfalls, limitations and things that surprised me                    |
+| **MCP servers** | Installing & configuring MCP servers (Chrome DevTools, Playwright, Firecrawl…) |
 | **Blog**      | Longer write-ups and experiments                                      |
 
 ## Contributing a note

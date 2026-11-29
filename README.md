@@ -29,6 +29,7 @@ docs/
   tools/              # AI tools, models, services
   workflows/          # end-to-end "how I built X" recipes
   gotchas/            # pitfalls and lessons learned
+  mcp-servers/        # installing & configuring MCP servers
 blog/                 # longer write-ups
 src/pages/index.js    # landing page
 ```

@@ -7,6 +7,7 @@ const topics = [
   {emoji: '🧰', title: 'Tools', to: '/docs/tools', desc: 'Notes on AI tools, models and services'},
   {emoji: '🔄', title: 'Workflows', to: '/docs/workflows', desc: 'Step-by-step recipes for building with AI'},
   {emoji: '⚠️', title: 'Gotchas', to: '/docs/gotchas', desc: 'Pitfalls and lessons learned'},
+  {emoji: '🔌', title: 'MCP Servers', to: '/docs/mcp-servers', desc: 'Installing & configuring MCP servers'},
 ];
 
 export default function Home() {
