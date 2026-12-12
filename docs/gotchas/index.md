@@ -14,7 +14,5 @@ Format suggestion — one gotcha per file or a numbered list per topic:
 title: Hallucinated APIs
 ---
 
-**Symptom:** the model invented a library function that doesn't exist.
-**Why:** …
-**Mitigation:** paste real docs/signatures into context, verify against the build.
+**Symptom:** the model invented a library function that doesn't exist. **Why:** … **Mitigation:** paste real docs/signatures into context, verify against the build.
 ```

@@ -5,7 +5,7 @@ title: Workflows
 
 # Workflows
 
-End-to-end recipes: how to actually *build* things with AI, step by step.
+End-to-end recipes: how to actually _build_ things with AI, step by step.
 
 Example skeleton for a workflow note:
 
@@ -16,8 +16,12 @@ sidebar_position: 1
 ---
 
 ## Goal
+
 ## Tools used
+
 ## Steps
+
 ## Prompt excerpts that worked
+
 ## Result & retro
 ```

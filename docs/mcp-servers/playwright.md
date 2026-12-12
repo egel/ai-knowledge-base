@@ -5,9 +5,7 @@ title: Playwright MCP
 
 # Playwright MCP
 
-Official MCP server from Microsoft exposing [Playwright](https://playwright.dev)
-browser automation: clicking, filling forms, taking snapshots and screenshots,
-running accessibility checks — all described in natural language to the model.
+Official MCP server from Microsoft exposing [Playwright](https://playwright.dev) browser automation: clicking, filling forms, taking snapshots and screenshots, running accessibility checks — all described in natural language to the model.
 
 ## Install
 

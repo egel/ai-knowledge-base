@@ -5,10 +5,9 @@ title: MCP Servers
 
 # MCP Servers
 
-Notes on installing and configuring **MCP (Model Context Protocol) servers** —
-the standard way to give AI clients (Claude, OpenCode, Cursor, …) access to
-tools and data sources.
+Notes on installing and configuring **MCP (Model Context Protocol) servers** — the standard way to give AI clients (Claude, OpenCode, Cursor, …) access to tools and data sources.
 
+<!-- prettier-ignore -->
 :::tip
 Add one note per server — e.g. `chrome-devtools.md`, `playwright.md`,
 `firecrawl-local.md` — with the install command, config snippet and gotchas

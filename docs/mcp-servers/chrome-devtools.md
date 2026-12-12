@@ -5,9 +5,7 @@ title: Chrome DevTools MCP
 
 # Chrome DevTools MCP
 
-Official MCP server exposing Chrome DevTools capabilities: navigate pages,
-evaluate JavaScript, take screenshots, inspect performance traces and network
-activity.
+Official MCP server exposing Chrome DevTools capabilities: navigate pages, evaluate JavaScript, take screenshots, inspect performance traces and network activity.
 
 ## Install
 

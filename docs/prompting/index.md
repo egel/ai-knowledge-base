@@ -7,6 +7,7 @@ title: Prompting
 
 Notes, patterns and examples about prompting AI models effectively.
 
+<!-- prettier-ignore -->
 :::tip
 Add a new note per technique — e.g. `docs/prompting/few-shot.md`, `chain-of-thought.md`.
 :::

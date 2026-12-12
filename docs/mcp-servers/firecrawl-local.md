@@ -5,9 +5,7 @@ title: Firecrawl (local)
 
 # Firecrawl MCP (local)
 
-Local variant of the [Firecrawl](https://firecrawl.dev) MCP server: gives the
-AI client web scraping and crawling tools — single-page scrape, whole-site
-crawl, site search, extraction — without depending on the hosted API.
+Local variant of the [Firecrawl](https://firecrawl.dev) MCP server: gives the AI client web scraping and crawling tools — single-page scrape, whole-site crawl, site search, extraction — without depending on the hosted API.
 
 This page documents two things:
 
@@ -16,14 +14,10 @@ This page documents two things:
 
 Verified setup: macOS + Docker 29, Firecrawl `v2.11.830`, API at `http://localhost:3002`.
 
+<!-- prettier-ignore -->
 :::caution Don't use the docs' pinned release
-The official self-hosting guide pins `v2.11.162`, but that tag **fails to build**:
-its Rust native crate has no `Cargo.lock`, and fresh `cargo` resolution now picks
-a conflicting `kuchikiki` version (`failed to select a version for 'kuchikiki'`,
-[firecrawl#5974](https://github.com/firecrawl/firecrawl/issues/5974)). The fix
-landed in newer releases (kuchikiki → `0.8.9-speedreader`, `Cargo.lock` added),
-so pin **`v2.11.830`** or later.
-:::
+
+The official self-hosting guide pins `v2.11.162`, but that tag **fails to build**: its Rust native crate has no `Cargo.lock`, and fresh `cargo` resolution now picks a conflicting `kuchikiki` version (`failed to select a version for 'kuchikiki'`, [firecrawl#5974](https://github.com/firecrawl/firecrawl/issues/5974)). The fix landed in newer releases (kuchikiki → `0.8.9-speedreader`, `Cargo.lock` added), so pin **`v2.11.830`** or later. :::
 
 ## Part 1 — Run the Firecrawl backend locally on Mac
 
@@ -41,10 +35,9 @@ cd firecrawl
 git checkout v2.11.830
 ```
 
+<!-- prettier-ignore -->
 :::note
-Pinning matters: the `docker-compose.yaml` contract (services, env variables)
-can change between releases. The commands below were verified against `v2.11.830`
-(see the caution above about why not `v2.11.162`).
+Pinning matters: the `docker-compose.yaml` contract (services, env variables) can change between releases. The commands below were verified against `v2.11.830` (see the caution above about why not `v2.11.162`).
 :::
 
 ### 2. Create a minimal `.env` in the repo root
@@ -70,13 +63,11 @@ docker compose up --build -d
 docker compose ps --all
 ```
 
-The stack runs the **Firecrawl API + workers**, a **Playwright** scraping
-service, **Redis**, **RabbitMQ**, and **PostgreSQL** (queue). Only the API is
-published to the host: **http://localhost:3002**.
+The stack runs the **Firecrawl API + workers**, a **Playwright** scraping service, **Redis**, **RabbitMQ**, and **PostgreSQL** (queue). Only the API is published to the host: **http://localhost:3002**.
 
+<!-- prettier-ignore -->
 :::warning
-The first build is slow (compiles the API image). Warnings about unset
-optional variables are expected for this baseline.
+The first build is slow (compiles the API image). Warnings about unset optional variables are expected for this baseline.
 :::
 
 ### 4. Verify
@@ -95,11 +86,11 @@ curl --fail-with-body --silent --max-time 75 -X POST http://localhost:3002/v2/sc
   -d '{"url":"https://example.com","formats":["markdown"],"timeout":60000}'
 ```
 
-A response with `"success": true` and a `markdown` field means the whole
-pipeline (API → scraping engine → outbound network) works end to end.
+A response with `"success": true` and a `markdown` field means the whole pipeline (API → scraping engine → outbound network) works end to end.
 
 ### 5. Stop / restart
 
+<!-- prettier-ignore -->
 :::warning
 I had problem with default code start of the project with `docker compose up -d` and had to remove following lines and after works correctly.
 
@@ -120,9 +111,9 @@ docker compose up -d     # start again (no --build needed after first run)
 
 ### Local limitations vs Firecrawl Cloud
 
-| Capability                           | Local stack                                                   |
-| ------------------------------------ | ------------------------------------------------------------- |
-| Scrape / crawl / map / search        | ✅ works out of the box                                       |
+| Capability | Local stack |
+| --- | --- |
+| Scrape / crawl / map / search | ✅ works out of the box |
 | LLM extraction, screenshots, actions | ❌ need Fire-engine / an OpenAI-compatible provider or Ollama |
 
 ### Troubleshooting quick hits
@@ -145,8 +136,7 @@ pnpm add -g firecrawl-mcp
 
 ### Configuration
 
-Point it at the locally running Firecrawl service with `FIRECRAWL_API_URL`
-(no API key needed for the local backend):
+Point it at the locally running Firecrawl service with `FIRECRAWL_API_URL` (no API key needed for the local backend):
 
 ```json
 {
