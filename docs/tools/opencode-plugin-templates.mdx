@@ -1,0 +1,53 @@
+---
+sidebar_position: 4
+title: OpenCode plugin templates
+---
+
+import CodeBlock from "@theme/CodeBlock";
+import ExampleTemplate from "!!raw-loader!./opencode-plugin-templates/_example-template.md";
+import SecondExampleTemplate from "!!raw-loader!./opencode-plugin-templates/_second-example-template.md";
+
+# OpenCode plugin templates
+
+Example templates for my OpenCode plugin
+[`template`](https://github.com/egel/opencode-action-template-plugin).
+
+Each template lives in its own markdown file prefixed with `_` (a Docusaurus
+partial, excluded from the sidebar) in
+[`docs/tools/opencode-plugin-templates/`](https://github.com/egel/ai-knowledge-base/tree/main/docs/tools/opencode-plugin-templates),
+so it is versioned, searchable and easy to keep up to date. The content is
+imported into this page and rendered with a code block, so you can copy it
+with a single click.
+
+## Example template
+
+<CodeBlock language="markdown" title="example-template.md" showLineNumbers>
+  {ExampleTemplate}
+</CodeBlock>
+
+## Second example template
+
+<CodeBlock
+  language="markdown"
+  title="second-example-template.md"
+  showLineNumbers
+>
+  {SecondExampleTemplate}
+</CodeBlock>
+
+## Adding a new template
+
+1. Create a new markdown file in `docs/tools/opencode-plugin-templates/`.
+2. Import it at the top of this page with `raw-loader`:
+
+```mdx
+import MyTemplate from "!!raw-loader!./opencode-plugin-templates/my-template.md";
+```
+
+3. Render it with:
+
+```mdx
+<CodeBlock language="markdown" title="my-template.md" showLineNumbers>
+  {MyTemplate}
+</CodeBlock>
+```

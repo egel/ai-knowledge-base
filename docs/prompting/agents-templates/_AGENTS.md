@@ -1,14 +1,3 @@
----
-sidebar_position: 3
-title: Writing a great AGENTS.md
----
-
-# Writing a great AGENTS.md
-
-Use this as a prompt (or checklist) when asking an LLM to create or improve an
-`AGENTS.md` file for a repository.
-
-```md
 You are helping me write an AGENTS.md file for my repository.
 
 AGENTS.md is the instruction file that coding agents (Claude Code, OpenCode,
@@ -82,9 +71,3 @@ grep and code blocks:
    or zero-width spaces) you left behind. Search the draft for them
    explicitly before finishing.
 4. Output only the final file content.
-```
-
-:::tip
-The strongest AGENTS.md files read like notes from a senior engineer to a new
-hire on their first day: terse, specific and slightly opinionated.
-:::
