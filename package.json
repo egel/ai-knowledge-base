@@ -12,7 +12,9 @@
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
     "write-translations": "docusaurus write-translations",
-    "write-heading-ids": "docusaurus write-heading-ids"
+    "write-heading-ids": "docusaurus write-heading-ids",
+    "format:md": "prettier --write \"docs/**/*.{md,mdx}\" \"blog/**/*.md\" \"*.md\"",
+    "lint:md": "prettier --check \"docs/**/*.{md,mdx}\" \"blog/**/*.md\" \"*.md\""
   },
   "dependencies": {
     "@docusaurus/core": "^3.9.1",
@@ -36,6 +38,7 @@
     ]
   },
   "devDependencies": {
+    "prettier": "^3.10.2",
     "raw-loader": "^4.0.2"
   }
 }
